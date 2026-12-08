@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+/* Class-based dark mode enable karne ke liye */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Custom font aur shadow configure karne ke liye */
+@theme {
+  --font-mono: "Space Mono", monospace;
+  --shadow-custom: 0px 16px 30px -10px rgba(70, 96, 187, 0.2);
+}
+
+body {
+  font-family: var(--font-mono);
+  background-color: #f6f8ff;
+  color: #4b6a9b;
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.dark body {
+  background-color: #141d2f;
+  color: #ffffff;
+}
